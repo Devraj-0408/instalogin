@@ -1,0 +1,17 @@
+{
+  "Employee": [
+    {
+      "username": "dj",
+      "password": "12345"
+    },
+    {
+      "username": "om",
+      "password": "12345"
+    },
+    {
+      "username": "de",
+      "password": "12345"
+    }
+    
+  ]
+}

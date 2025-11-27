@@ -1,0 +1,22 @@
+
+
+    <div class="fom">
+        <form (ngSubmit)="login()" id="Form">
+            <img style="width: 70%; margin-left: 35px; margin-top: 20px;" src="../../assets/insta.jpg" alt="img">
+            <input [(ngModel)]="name" name="name" id="input" class="form-control"  type="text" placeholder="username" required> <br>
+            <input [(ngModel)]="pass" name="pass" id="input" class="form-control"  type="password" placeholder="password" required><br>
+            <button (click)="login()" id="login" type="submit" >login</button>
+            <br> 
+            <div class="or">
+            <hr style="color: rgb(255, 255, 255);">
+            </div><br>
+            <div>
+                <img style="width: 20px; margin-left: 35px;" src="../../assets/communication.png" alt="img">
+                &nbsp;<a style="text-decoration: none;" href="https://www.facebook.com/"><span style="color: rgb(65, 134, 236);">Login with Facebook</span></a>
+            </div>
+            <a type="reset" style=" margin-left: 60px; color: aliceblue; justify-content: center; text-decoration: none; margin-bottom: 20px;" href="">Forget password?</a>
+            <a type="reset" style=" margin-left: 90px; color: aliceblue; justify-content: center; text-decoration: none; margin-bottom: 20px;" href="http://localhost:4200/signup">sign up?</a><br>
+
+        </form>
+    </div>
+

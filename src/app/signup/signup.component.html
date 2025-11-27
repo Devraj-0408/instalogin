@@ -1,0 +1,18 @@
+
+
+
+<form action="" #formData="ngForm" (ngSubmit)="register(formData)">
+     <h1>signup form</h1>
+     <br>
+    <div class="form-group">
+            <input class="form-control" type="username"  placeholder="username" #id name="name" [(ngModel)]="name">
+    </div>
+<br>
+    <div class="form-group">
+        <input class="form-control" type="password"  name="password" placeholder="password" #id name="pass" [(ngModel)]="pass">
+    </div>
+
+    <br>
+    <button class="btn btn-primary">Reset</button>&nbsp;&nbsp;
+    <button class="btn btn-success">Signup</button>
+</form>
